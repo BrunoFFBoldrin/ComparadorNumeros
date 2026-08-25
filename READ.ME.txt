@@ -1,0 +1,30 @@
+# Comparação de Números
+
+## 📖 Descrição
+Peça ao usuário para inserir dois números inteiros.  
+Compare os números e imprima uma mensagem indicando:
+- Se são **iguais**
+- Se são **diferentes**
+- Se o **primeiro é maior**
+- Se o **segundo é maior**
+
+## 🖥️ Exemplo de execução
+Digite o primeiro número: 10
+Digite o segundo número: 20
+Resultado: O segundo número é maio
+
+
+## ⚙️ Como executar
+1. Compile o programa:
+   ```bash
+   javac Main.java
+2. Execute:
+   java Main
+   ´´´
+📌 Notas
+O programa deve tratar apenas números inteiros.
+
+Pode ser interessante validar entradas para evitar erros caso o usuário digite algo que não seja número.
+
+
+---
